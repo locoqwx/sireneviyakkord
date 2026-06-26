@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Преподаватели | Сиреневый Аккорд</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Nunito:wght@700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #C4A4F5;
+            --primary-dark: #A383D6;
+            --bg-top: #8FA5F0;
+            --bg-menu: #E6EAF5;
+            --white: #ffffff;
+            --text-dark: #333333;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Montserrat', sans-serif; color: var(--text-dark); background-color: var(--white); }
+        h1, h2, h3 { font-family: 'Nunito', sans-serif; }
+        a { text-decoration: none; color: inherit; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 15px; }
+        header {
+            background: linear-gradient(135deg, var(--bg-top), #A3B9E6);
+            padding: 40px 0 20px;
+            color: white;
+            text-align: center;
+        }
+        .header-title { font-size: 32px; font-weight: 700; margin-bottom: 10px; }
+        .header-subtitle { font-size: 18px; font-weight: 400; opacity: 0.9; max-width: 700px; margin: 0 auto; }
+        .nav-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+            gap: 12px;
+            margin-top: 30px;
+            padding: 0 10px;
+        }
+        .nav-btn {
+            background: var(--white);
+            color: var(--text-dark);
+            padding: 12px 20px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        .nav-btn:hover { background: var(--primary); color: white; }
+        .nav-btn.active { background: var(--primary); color: white; }
+        .main-content { padding: 60px 0; }
+        .section-title-center { text-align: center; font-size: 32px; margin-bottom: 40px; color: var(--text-dark); }
+        .teachers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .teacher-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            text-align: center;
+            padding-bottom: 30px;
+        }
+        .teacher-img-wrapper {
+            width: 100%;
+            height: 300px;
+            overflow: hidden;
+            background: var(--bg-menu);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 80px;
+            color: var(--primary-dark);
+        }
+        .teacher-img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .teacher-info h3 { margin: 20px 0 10px; color: var(--primary-dark); }
+        .teacher-info p { color: #666; padding: 0 20px; font-size: 14px; }
+        footer {
+            background: #1a1a1a;
+            color: #aaa;
+            padding: 40px 0;
+            text-align: center;
+            margin-top: 60px;
+        }
+        @media (max-width: 768px) {
+            .header-title { font-size: 24px; }
+            .nav-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-title"> 
+                <span>Сиреневый Аккорд</span>
+               </div>
+            <p class="header-subtitle">Музыкальная школа — место, где раскрывается талант!</p>
+            <div class="nav-grid">
+                <a href="index.html" class="nav-btn">🏠 Главная</a>
+                <a href="program.html" class="nav-btn">📋 Программа</a>
+                <a href="teachers.html" class="nav-btn active">🎓 Преподаватели</a>
+                <a href="history.html" class="nav-btn">📜 Наша история</a>
+                <a href="news.html" class="nav-btn">📰 Новости</a>
+                <a href="schedule.html" class="nav-btn">🗓️ Расписание</a>
+                <a href="materials.html" class="nav-btn">📚 Материалы</a>
+                <a href="reviews.html" class="nav-btn">💬 Отзывы</a>
+                <a href="contacts.html" class="nav-btn">📞 Контакты</a>
+                <a href="faq.html" class="nav-btn">❓ Вопрос-ответ</a>
+            </div>
+        </div>
+    </header>
+    <main class="main-content">
+        <div class="container">
+            <h2 class="section-title-center">Наши преподаватели</h2>
+            <p style="text-align: center; color: #666; margin-bottom: 40px; max-width: 600px; margin-left: auto; margin-right: auto;">
+                В нашей школе работают профессионалы, которые не только знают теорию, но и сами выступают на сцене. 
+                Они умеют найти подход к любому ученику, будь то ребенок или взрослый.
+            </p>
+            <div class="teachers-grid">
+                <div class="teacher-card">
+                    <div class="teacher-img-wrapper">
+                        <img src="препод 1.jpg" alt="Анна Петрова">
+                    </div>
+                    <div class="teacher-info">
+                        <h3>Анна Петрова</h3>
+                        <p>Преподаватель фортепиано и сольфеджио. Стаж работы 15 лет. Лауреат международных конкурсов.</p>
+                    </div>
+                </div>
+                <div class="teacher-card">
+                    <div class="teacher-img-wrapper">
+                        <img src="препод 2.jpg" alt="Иван Сидоров">
+                    </div>
+                    <div class="teacher-info">
+                        <h3>Иван Сидоров</h3>
+                        <p>Преподаватель гитары и укулеле. Автор собственной методики обучения для начинающих.</p>
+                    </div>
+                </div>
+                <div class="teacher-card">
+                    <div class="teacher-img-wrapper">
+                        <img src="препод 3.jpg" alt="Елена Козлова">
+                    </div>
+                    <div class="teacher-info">
+                        <h3>Елена Козлова</h3>
+                        <p>Преподаватель вокала и эстрадного мастерства. Солистка городского театра.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Музыкальная школа "Сиреневый Аккорд". Все права защищены.</p>
+            <p style="font-size: 14px; margin-top: 10px; opacity: 0.7;">г. Москва, ул. Музыкальная, д. 1 | +7 (999) 000-00-00</p>
+        </div>
+    </footer>
+</body>
+</html>
